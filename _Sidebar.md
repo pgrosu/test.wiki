@@ -1,1 +1,1 @@
-My page
+My page  [Second-Page](https://github.com/pgrosu/test/wiki/Second-Page)
